@@ -36,3 +36,16 @@ CSU01 - Inserir dinheiro
 ||2. Enquanto o Cliente não retirar a nota de papel-moeda, o Sistema informa que a nota de papel-moeda é inválida.|
 |3. O Cliente retira a nota de papel-moeda. ||
 ||4. Volta ao passo 6 do Fluxo Principal.|
+
+### 1.3.2 CSU02 – Solicitar bilhete
+
+| Identificador   | CSU02                                             |
+|-----------------|---------------------------------------------------|
+| Nome            | Solicitar bilhete                                  |
+| Atores          | Cliente                                            |
+| Sumário         | Um único bilhete de transporte é impresso.         |
+| Complexidade    | Fácil                                              |
+| Regras de Negócio| N/D                                               |
+| Pré-condições   | N/D                                                |
+| Pós-condição    | Um bilhete é impresso e seu valor é debitado do saldo disponível. |
+| Pontos de Inclusão | N/D                                             |
